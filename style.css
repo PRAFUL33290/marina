@@ -1,0 +1,140 @@
+:root {
+    color-scheme: dark;
+    --gold: #e2b875;
+    --cream: #f9f0e2;
+    --muted: #d3c7b9;
+    --red: #861c1e;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    padding: 32px 20px;
+    background: #100d0d;
+    color: var(--cream);
+    font: 16px/1.7 "Segoe UI", Tahoma, sans-serif;
+}
+
+.proposal {
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+    background: #191413;
+    border: 1px solid #735535;
+    box-shadow: 0 24px 70px #0008;
+}
+
+.hero {
+    padding: 60px 24px 72px;
+    text-align: center;
+    background: radial-gradient(ellipse at top, #a33731, transparent 70%), linear-gradient(135deg, #54131b, #921f1e 55%, #48141b);
+    border-bottom: 1px solid var(--gold);
+}
+
+.brand, .section-label, .eyebrow, .card-number {
+    color: var(--gold);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+
+.brand { margin: 0; }
+.eyebrow { margin: 58px 0 12px; color: #f3d9b6; }
+h1, h2, h3, .schedule-aside p { font-family: Georgia, "Times New Roman", serif; }
+h1 { margin: 0; font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.1; font-weight: 400; }
+h1 em, .schedule-aside em { color: #f0c989; font-weight: 400; }
+.hero-subtitle { margin: 22px 0 28px; color: #f8e9df; }
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    color: #21130e;
+    background: var(--gold);
+    border: 1px solid var(--gold);
+    text-decoration: none;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.button span { margin-left: 12px; }
+.button:hover, .button:focus-visible { background: #f5d49c; }
+.button:focus-visible, a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.button-light { color: white; background: transparent; border-color: #e9c99c; }
+.button-light:hover, .button-light:focus-visible { color: #21130e; }
+
+.section { padding: 62px 70px; }
+.section-label { margin: 0 0 10px; }
+h2 { margin: 0 0 22px; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.18; font-weight: 400; }
+.intro > p:not(.section-label) { max-width: 740px; color: var(--muted); }
+.intro strong { color: var(--cream); }
+
+.project-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+    padding: 23px 0;
+    border-top: 1px solid #584431;
+    border-bottom: 1px solid #584431;
+}
+
+.project-details span, .project-details strong { display: block; }
+.project-details span { color: var(--gold); font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; }
+.project-details strong { margin-top: 4px; font-weight: 600; }
+
+.pricing { background: #211917; }
+.section-intro, .pricing-note, .card > p:not(.card-number):not(.price), .schedule p, .conditions p { color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 30px; }
+.card { padding: 30px; border: 1px solid #80613d; background: #191413; }
+.card-featured { background: #311a19; border-color: var(--gold); }
+.card-number { margin: 0 0 14px; }
+.card h3 { margin: 0; font-size: 1.6rem; font-weight: 400; }
+.price { margin: 12px 0; color: var(--gold); font-size: 2rem; font-weight: 700; }
+.price span { font-size: .8rem; }
+.card ul { padding: 20px 0 0; margin: 20px 0 0; border-top: 1px solid #584431; list-style: none; }
+.card li { position: relative; padding-left: 24px; margin: 10px 0; }
+.card li::before { content: "✦"; position: absolute; left: 0; color: var(--gold); }
+.pricing-note { margin: 22px 0 0; font-size: .88rem; }
+
+.schedule { display: grid; grid-template-columns: 2fr 1fr; gap: 50px; align-items: center; }
+.schedule .button { margin-top: 14px; }
+.schedule-aside { padding: 35px 20px; border: 1px solid #80613d; text-align: center; }
+.schedule-aside span { color: var(--gold); font-size: 2rem; }
+.schedule .schedule-aside p { margin: 12px 0 0; color: var(--cream); font-size: 1.5rem; line-height: 1.4; }
+.conditions { background: #211917; }
+.condition-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.condition-grid h3 { margin: 0; color: var(--gold); font-size: 1.2rem; font-weight: 400; }
+.condition-grid p { margin-bottom: 0; font-size: .9rem; }
+footer { padding: 35px 20px; text-align: center; }
+footer p:not(.brand) { margin: 10px 0; color: var(--muted); }
+footer a { color: var(--gold); }
+
+@media (max-width: 680px) {
+    body { padding: 0; }
+    .proposal { border: 0; }
+    .hero { padding: 40px 20px 55px; }
+    .eyebrow { margin-top: 45px; }
+    .section { padding: 45px 24px; }
+    .project-details, .cards, .schedule, .condition-grid { grid-template-columns: 1fr; }
+    .project-details { gap: 16px; }
+    .schedule { gap: 30px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+@media print {
+    body { padding: 0; background: white; color: black; }
+    .proposal { max-width: none; border: 0; box-shadow: none; }
+    .hero, .pricing, .conditions, .proposal, .card, .card-featured { background: white; color: black; }
+    .section { padding: 25px; }
+    .brand, .section-label, .eyebrow, .card-number, .price, h1 em, .project-details span, .condition-grid h3, footer a { color: #71201b; }
+    .intro > p:not(.section-label), .intro strong, .section-intro, .pricing-note, .card > p:not(.card-number):not(.price), .schedule p, .schedule .schedule-aside p, .conditions p, footer p:not(.brand), .hero-subtitle { color: black; }
+    .button { color: black; }
+    .card { break-inside: avoid; }
+}
