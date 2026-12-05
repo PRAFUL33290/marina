@@ -920,6 +920,12 @@ a:focus-visible {
     margin-bottom: 24px;
 }
 
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
 /* Conditions */
 .condition-grid {
     display: grid;
@@ -949,31 +955,158 @@ a:focus-visible {
     color: var(--text-muted);
 }
 
-/* Footer */
+/* Footer (aligné avec parvati-india.fr) */
 .site-footer {
-    padding: 40px 0 48px;
-    text-align: center;
+    padding: 56px 0 36px;
     background-color: var(--bg-warm);
+    border-top: 3px solid var(--primary);
+    scroll-margin-top: 84px;
 }
 
-.footer-ornament {
-    color: var(--gold);
-    font-size: 18px;
-    margin-bottom: 10px;
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.9fr 1.25fr;
+    gap: 36px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid var(--border-strong);
+}
+
+.footer-logo-link {
+    display: inline-block;
+    line-height: 0;
+    margin-bottom: 14px;
+}
+
+.footer-logo {
+    width: 150px;
+    height: auto;
 }
 
 .footer-brand {
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 700;
-    letter-spacing: 0.14em;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
     color: var(--primary);
-    margin-bottom: 6px;
+    margin: 0 0 8px;
 }
 
-.site-footer p {
-    font-size: 15px;
+.footer-text {
+    font-size: 14.5px;
+    line-height: 1.6;
     color: var(--text-muted);
-    margin-bottom: 6px;
+    margin: 0 0 18px;
+}
+
+.footer-cta {
+    min-height: 40px;
+}
+
+.footer-heading {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin: 0 0 14px;
+}
+
+.footer-links,
+.footer-infos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links li:last-child {
+    margin-bottom: 0;
+}
+
+.footer-links a {
+    font-size: 14.5px;
+    font-weight: 500;
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-infos li {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.footer-infos strong {
+    color: var(--text);
+}
+
+.footer-infos a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-infos a:hover,
+.footer-infos a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-courses {
+    margin: 14px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+.footer-bottom {
+    padding-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 24px;
+}
+
+.footer-signoff {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.footer-legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+}
+
+.footer-legal a {
+    font-size: 12.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.footer-legal a:hover,
+.footer-legal a:focus-visible {
+    color: var(--primary);
 }
 
 .text-link {
@@ -1027,9 +1160,15 @@ a:focus-visible {
 }
 
 @media (max-width: 768px) {
-    .cards {
+    .cards,
+    .footer-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
+        gap: 24px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
     }
 
     .condition-grid {
