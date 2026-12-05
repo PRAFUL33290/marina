@@ -234,45 +234,41 @@ a:focus-visible {
 
 /* Hero */
 .hero {
-    padding: 56px 0 64px;
-    background: linear-gradient(180deg, #FFFDF8 0%, #FFFFFF 100%);
+    padding: 44px 0 56px;
+    background: linear-gradient(180deg, #FFFBF2 0%, #FFFFFF 100%);
     border-bottom: 1px solid var(--border);
+    scroll-margin-top: 84px;
 }
 
 .hero-grid {
     display: grid;
-    grid-template-columns: 1fr 1.12fr;
+    grid-template-columns: 1.12fr 0.88fr;
     align-items: center;
     gap: 44px;
 }
 
 .hero-subtitle {
-    margin: 18px 0 28px;
+    margin: 16px 0 18px;
     font-size: 17px;
     line-height: 1.65;
     color: var(--text-muted);
+}
+
+.hero-music-note {
+    margin: 0 0 26px;
+    padding: 14px 18px;
+    background-color: var(--secondary-soft);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text);
 }
 
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
-}
-
-.hero-media {
-    margin: 0;
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-md);
-    border: 4px solid #FFFFFF;
-    background-color: var(--secondary-soft);
-}
-
-.hero-media img {
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    object-position: center 22%;
 }
 
 /* Sections */
@@ -1108,7 +1104,8 @@ a:focus-visible {
     }
 
     .hero {
-        padding: 28px 0 36px;
+        padding: 24px 0 36px;
+        scroll-margin-top: 108px;
     }
 
     h1 {
@@ -1121,16 +1118,13 @@ a:focus-visible {
 
     .hero-subtitle {
         font-size: 15.5px;
-        margin: 14px 0 22px;
+        margin: 12px 0 14px;
     }
 
-    .hero-media {
-        border-radius: var(--radius-md);
-        border-width: 3px;
-    }
-
-    .hero-media img {
-        aspect-ratio: 4 / 3;
+    .hero-music-note {
+        padding: 12px 14px;
+        font-size: 14.5px;
+        margin-bottom: 20px;
     }
 
     .hero-actions {
@@ -1151,19 +1145,47 @@ a:focus-visible {
     }
 
     .ios-player {
+        max-width: 336px;
         border-radius: 30px;
     }
 
     .ios-player-content {
-        padding: 12px 20px 22px;
+        padding: 12px 20px 20px;
+    }
+
+    .ios-grabber {
+        margin-bottom: 16px;
     }
 
     .ios-artwork-frame {
-        margin-bottom: 18px;
+        max-width: 220px;
+        margin: 0 auto 16px;
+    }
+
+    .ios-track-row {
+        margin-bottom: 14px;
     }
 
     .ios-track-title {
-        font-size: 18.5px;
+        font-size: 18px;
+    }
+
+    .ios-track-artist {
+        font-size: 13.5px;
+    }
+
+    .ios-progress-block {
+        margin-bottom: 14px;
+    }
+
+    .ios-controls {
+        gap: 28px;
+        margin-bottom: 16px;
+    }
+
+    .ios-play-btn {
+        width: 56px;
+        height: 56px;
     }
 
     .card,
